@@ -46,12 +46,13 @@ let isFirebaseConfigured = false;
 
 try {
   const firebaseConfig = {
-    apiKey: "PASTE_YOUR_API_KEY",
-    authDomain: "PASTE_YOUR_AUTH_DOMAIN",
-    projectId: "PASTE_YOUR_PROJECT_ID",
-    storageBucket: "PASTE_YOUR_STORAGE_BUCKET",
-    messagingSenderId: "PASTE_YOUR_SENDER_ID",
-    appId: "PASTE_YOUR_APP_ID"
+    apiKey: "AIzaSyD1mJ1u1HyECVkgEYnHBCunaT-6dpN2uUg",
+    authDomain: "mohammad-ali-portfolio-b7ded.firebaseapp.com",
+    projectId: "mohammad-ali-portfolio-b7ded",
+    storageBucket: "mohammad-ali-portfolio-b7ded.firebasestorage.app",
+    messagingSenderId: "130151394428",
+    appId: "1:130151394428:web:877084719e964c882a6df9",
+    measurementId: "G-3BY0ZP83VV"
   };
   firebaseApp = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
   auth = getAuth(firebaseApp);
